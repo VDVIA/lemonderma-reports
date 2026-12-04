@@ -443,7 +443,7 @@ html[lang=ja] label.lb,html[lang=ja] .hint,html[lang=ja] .lead,html[lang=ja] .co
       <div class="tl-node"></div>
       <div class="tl-body">
         <p class="tl-date">12月21日（月）</p>
-        <p class="tl-label">4週間のスタート。セットは順次お送りします。年末年始の配送状況によっては、到着がスタート後になることがあります。</p>
+        <p class="tl-label">4週間のスタート。セットはそれまでにお手元に届きます。</p>
       </div>
     </div>
   </div>
@@ -990,7 +990,7 @@ form.addEventListener('change', e => {
 /* ── 작성 중인 내용 임시 보관 (새로고침해도 안 날아간다) ───────── */
 function payload(){
   return {
-    market: 'jp', prefecture: v('prefecture'), name: v('name'), instagram: v('instagram'),
+    market: 'jp', cohort: 2, prefecture: v('prefecture'), name: v('name'), instagram: v('instagram'),
     ageBand: rad('ageBand'), skinType: chk('skinType').join(', '),
     /* 민감성은 피부 타입 보기 중 하나 — 시트 민감성 열은 여기서 파생시킨다 */
     sensitive: chk('skinType').indexOf('敏感肌') >= 0 ? 'Y' : 'N',
