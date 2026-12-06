@@ -418,7 +418,7 @@ html[lang=ja] label.lb,html[lang=ja] .hint,html[lang=ja] .lead,html[lang=ja] .co
 
   <div class="box">
     <p class="box-label">お願いしたいこと</p>
-    <p>4週間の最後に、率直な感想を<b>リール1本</b>で。
+    <p>4週間の最後に、率直な感想を<b>リールかX動画1本</b>で。
       <span class="free">形式は自由です。大切なのは、正直であることだけです。</span>
     </p>
   </div>
@@ -550,9 +550,16 @@ html[lang=ja] label.lb,html[lang=ja] .hint,html[lang=ja] .lead,html[lang=ja] .co
       </div>
 
       <div class="f">
-        <label class="lb" for="instagram">Instagramのアカウント名<span class="req">*</span></label>
+        <label class="lb" for="instagram">Instagramのアカウント名<span class="req">*</span>
+          <span class="hint">InstagramかX、どちらか一つあればOKです。</span>
+        </label>
         <input type="text" id="instagram" name="instagram" placeholder="@アカウント名" autocapitalize="none" autocorrect="off" spellcheck="false">
-        <p class="err" id="e-instagram">Instagramのアカウント名を入力してください。</p>
+        <p class="err" id="e-instagram">InstagramかXのアカウント名を、どちらか入力してください。</p>
+      </div>
+
+      <div class="f">
+        <label class="lb" for="xhandle">X（旧Twitter）のアカウント名</label>
+        <input type="text" id="xhandle" name="xhandle" placeholder="@アカウント名" autocapitalize="none" autocorrect="off" spellcheck="false">
       </div>
 
       <div class="f">
@@ -676,7 +683,7 @@ html[lang=ja] label.lb,html[lang=ja] .hint,html[lang=ja] .lead,html[lang=ja] .co
             <b>参加します。</b>
           </label>
           <ul>
-            <li><span class="d">·</span><span>4週間の最後に、リールを1本投稿し、元のファイルをお送りします。レモンダーマは、クレジット付きで自社のチャンネル・ウェブサイト・広告に掲載する場合があります。広告に使う場合は、事前にご連絡します。</span></li>
+            <li><span class="d">·</span><span>4週間の最後に、リールかX動画を1本投稿し、元のファイルをお送りします。レモンダーマは、クレジット付きで自社のチャンネル・ウェブサイト・広告に掲載する場合があります。広告に使う場合は、事前にご連絡します。</span></li>
             <li><span class="d">·</span><span>いただいた情報は、メンバーの選考とご連絡のためだけに使い、ほかの誰にも渡しません。2期の終了後に削除します。ご住所は、選ばれた場合にのみお伺いします。</span></li>
             <li><span class="d">·</span><span>次の募集が始まったら、お知らせを受け取りたいです。</span></li>
           </ul>
@@ -927,7 +934,8 @@ function validateStep(n){
   if (n === 1){
     if (!v('prefecture')) flagF('prefecture'); else markField('prefecture', false);
     if (v('prefecture') === '__out'){ gate.classList.add('on'); firstBad = firstBad || gate; }
-    ['name','instagram'].forEach(id => v(id) ? markField(id,false) : flagF(id));
+    v('name') ? markField('name',false) : flagF('name');
+    (v('instagram') || v('xhandle')) ? markField('instagram',false) : flagF('instagram');
     rad('ageBand') ? markGroup('ageBand',false) : flagG('ageBand');
   }
   if (n === 2){
@@ -988,9 +996,14 @@ form.addEventListener('change', e => {
 });
 
 /* ── 작성 중인 내용 임시 보관 (새로고침해도 안 날아간다) ───────── */
+/* 시트 '인스타 핸들' 칸 하나에 인스타·X를 함께 적는다 (Apps Script 무변경) */
+function igx(){
+  const ig = v('instagram'), x = v('xhandle').replace(/^@/, '');
+  return [ig, x ? 'X:@' + x : ''].filter(Boolean).join(' / ');
+}
 function payload(){
   return {
-    market: 'jp', cohort: 2, prefecture: v('prefecture'), name: v('name'), instagram: v('instagram'),
+    market: 'jp', cohort: 2, prefecture: v('prefecture'), name: v('name'), instagram: igx(), igRaw: v('instagram'), xhandle: v('xhandle'),
     ageBand: rad('ageBand'), skinType: chk('skinType').join(', '),
     /* 민감성은 피부 타입 보기 중 하나 — 시트 민감성 열은 여기서 파생시킨다 */
     sensitive: chk('skinType').indexOf('敏感肌') >= 0 ? 'Y' : 'N',
@@ -1009,7 +1022,8 @@ function pick(name, value){
 function restore(){
   let d; try{ d = JSON.parse(localStorage.getItem(SAVE_KEY) || 'null'); }catch(e){ return; }
   if (!d) return;
-  ['prefecture','name','instagram','lastProduct','lastReason','why','lineId','email']
+  if (d.igRaw !== undefined) d.instagram = d.igRaw;
+  ['prefecture','name','instagram','xhandle','lastProduct','lastReason','why','lineId','email']
     .forEach(id => { if (d[id]) document.getElementById(id).value = d[id]; });
   ['ageBand','kbeauty'].forEach(n => { if (d[n]) pick(n, d[n]); });
   (d.skinType || '').split(', ').filter(Boolean).forEach(val => pick('skinType', val));
