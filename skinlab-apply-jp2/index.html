@@ -664,10 +664,11 @@ html[lang=ja] label.lb,html[lang=ja] .hint,html[lang=ja] .lead,html[lang=ja] .co
       <p class="lead">ご住所は、まだお伺いしません。選ばれた場合にのみお伺いします。</p>
 
       <div class="f">
-        <label class="lb" for="lineId">LINE ID
-          <span class="hint">任意です。お持ちの場合のみで構いません。選ばれた方へのご案内は、InstagramのDMまたはLINEでお送りします。ID検索をオフにしている場合は、空欄で構いません。</span>
+        <label class="lb" for="lineId">LINE ID<span class="req">*</span>
+          <span class="hint">選ばれた方へのご案内を、LINEでお送りします。LINEアプリの［ホーム］→［設定］→［プロフィール］でIDを確認できます。「ID検索を許可」はオンにしてください。</span>
         </label>
         <input type="text" id="lineId" name="lineId" placeholder="例：lemonderma" autocapitalize="none" autocorrect="off" spellcheck="false">
+        <p class="err" id="e-lineId">LINE IDを入力してください。</p>
       </div>
 
       <div class="f">
@@ -951,6 +952,7 @@ function validateStep(n){
     v('why').length >= 2 ? markField('why',false) : flagF('why');
   }
   if (n === 5){
+    v('lineId').length >= 2 ? markField('lineId',false) : flagF('lineId');
     /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v('email')) ? markField('email',false) : flagF('email');
     const ok = document.getElementById('consent').checked;
     document.getElementById('e-consent').classList.toggle('on', !ok);
