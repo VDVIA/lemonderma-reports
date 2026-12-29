@@ -1,0 +1,318 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8">
+<meta name="robots" content="noindex,nofollow"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>millimilli 케이스 스터디 — 레몬더마 리서치</title>
+<link rel="stylesheet" href="https://use.typekit.net/ycy6gis.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/static/pretendard.css">
+<style>
+:root{--y:#E6EE7A;--y2:#ddea65;--hl:rgba(221,247,70,.3);--g:#025200;--ink:#1d1d1b;--mut:#6b6b63;--line:#e9e6c4;--red:#b4462b}
+*{box-sizing:border-box}body{margin:0;font-family:'neue-haas-grotesk-text','Pretendard',system-ui,sans-serif;color:var(--ink);
+background:linear-gradient(#fefcd0,#fff 520px);line-height:1.65;font-size:16px}
+.wrap{max-width:1000px;margin:0 auto;padding:44px 22px 90px}
+h1{font-family:'adobe-caslon-pro','Pretendard',serif;font-weight:600;font-size:40px;line-height:1.2;margin:.2em 0 .3em}
+h2{font-family:'adobe-caslon-pro','Pretendard',serif;font-size:28px;margin:64px 0 10px;padding-top:14px;border-top:2px solid var(--y2)}
+h2 small{font-family:'Pretendard',sans-serif;font-size:13px;color:var(--mut);font-weight:500;margin-left:8px}
+h3{font-size:17px;margin:28px 0 8px}
+.kick{font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--mut)}
+.lede{font-size:19px;max-width:860px}
+mark{background:linear-gradient(transparent 55%,var(--hl) 55%);padding:0 2px}
+.num{color:var(--g);font-weight:700}
+.tiles{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:24px 0}
+@media(max-width:760px){.tiles{grid-template-columns:1fr 1fr}}
+.tile{background:#fff;border:1px solid var(--y2);border-radius:12px;padding:12px 14px}
+.tile b{display:block;font-size:26px;color:var(--g);line-height:1.15}.tile span{font-size:12.5px;color:var(--mut)}
+.card{background:#fff;border:1px solid var(--line);border-radius:12px;padding:18px 20px;margin:14px 0}
+.toc{columns:2;font-size:14px;margin:10px 0 0;padding-left:18px}.toc a{color:var(--ink)}
+.chart{width:100%;height:auto;display:block;margin:8px 0}
+.chart .lb{font-size:13px;fill:var(--ink)}.chart .lb.us{fill:var(--mut)}
+.chart .bar{fill:var(--y)}.chart .bar.us{fill:#d9d6b5}.chart .bar.hot{fill:#b9c246}.chart .val{font-size:12px;fill:var(--g);font-weight:600}
+.chart .grid{stroke:#eceac8}.chart .ax{font-size:11px;fill:var(--mut)}
+.chart .line{fill:none;stroke:var(--g);stroke-width:2.2}
+.chart .ev{stroke:#b9c246;stroke-dasharray:3 3}.chart .evt{font-size:11px;fill:var(--ink)}
+.flow .fb{fill:#fff;stroke:var(--y2);stroke-width:1.5}.flow .fb.hot{fill:#fbfde3;stroke:#b9c246}
+.flow .ft{font-size:14px;font-weight:700;fill:var(--ink)}.flow .fs{font-size:12px;fill:#4a4a44}.flow .fh{font-size:12px;fill:var(--mut);font-weight:600}
+.flow .fa{stroke:var(--g);stroke-width:1.8;fill:none}.flow .fah{fill:var(--g)}
+table{width:100%;border-collapse:collapse;font-size:14px;margin:10px 0}
+th,td{text-align:left;padding:8px 9px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:12px;color:var(--mut);font-weight:600;background:#fdfcea}
+td.z{color:var(--red);font-weight:700}td.ok{color:var(--g);font-weight:700}
+.strip{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:10px;margin:12px 0}
+.strip figure,.tt figure{margin:0}.strip img{width:100%;border-radius:8px;border:1px solid var(--line);display:block}
+.strip figcaption,.tt figcaption{font-size:12px;color:var(--mut);margin-top:4px;line-height:1.4}
+.tt{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:10px;margin:12px 0}
+.tt img{width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:8px;border:1px solid var(--line);display:block}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:14px}.grid3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:14px}
+.vids{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;margin:12px 0}
+@media(max-width:760px){.grid2,.grid3{grid-template-columns:1fr}.vids{grid-template-columns:1fr 1fr}h1{font-size:30px}.toc{columns:1}}
+.meta img,.meta video{width:100%;border-radius:10px;border:1px solid var(--line);display:block;background:#000}
+.meta .cap{font-size:12.5px;margin-top:6px;line-height:1.45}
+.sheet img{width:100%;border-radius:10px;border:1px solid var(--line)}
+.do{border-left:4px solid var(--g)}.dont{border-left:4px solid var(--red)}.warn{border-left:4px solid #c08a00}
+.note{font-size:13px;color:var(--mut)}
+ul.tight li{margin:4px 0}
+.vs td:first-child{width:24%;font-weight:600}
+.tag{display:inline-block;font-size:11px;padding:1px 7px;border-radius:9px;background:#f1f0d8;color:#555}
+.tag.r{background:#f7e3dd;color:var(--red)}.tag.g{background:#e3f0dc;color:var(--g)}
+.steps{display:flex;flex-wrap:wrap;align-items:stretch;gap:6px;margin:12px 0}
+.steps .st{flex:1 1 130px;background:#fff;border:1.5px solid var(--y2);border-radius:10px;padding:9px 11px;font-size:12.5px;line-height:1.4}
+.steps .st b{display:block;font-size:13.5px;margin-bottom:2px}.steps .st span{color:#4a4a44}
+.steps .ar{align-self:center;color:var(--g);font-weight:700}
+.sum td:first-child{width:30%;font-weight:600}
+</style></head><body><div class="wrap">
+
+<div class="kick">경쟁 브랜드 해부 · 스냅샷 2026-12-29 · 내부 리서치</div>
+<h1>millimilli — $14.99 미스트 한 개로 미국에서 월 3천 개를 파는 구조</h1>
+<p class="lede">한 줄 답: <mark>광고로 산 수요가 아니다.</mark> 인플루언서 플랫폼을 가진 대표가 만든 브랜드가, 미스트 한 개에 <b>"팔자주름"</b>이라는 고민 하나를 붙이고,
+소형 크리에이터 수백 명을 제휴 · 협찬으로 깔아 아마존 밖에서 브랜드 이름 검색을 만든다. 아마존과 틱톡샵은 그 검색을 받아 판다.
+터진 영상은 없다. 싼 값(<b>$14.99</b>)과 넓게 깐 사람 수가 일을 한다.</p>
+
+<div class="tiles">
+<div class="tile"><b>$14.99</b><span>미스트 값. 7개월 동안 할인은 −15~20% 세 번뿐</span></div>
+<div class="tile"><b>2,200+</b><span>아마존 미국 "지난달 구매" 배지 하한 합 (상한까지 약 3,500)</span></div>
+<div class="tile"><b>9,182</b><span>미국 틱톡샵 미스트 누적 판매 (7개월)</span></div>
+<div class="tile"><b>474명</b><span>틱톡 외부 크리에이터 (인스타 141명 별도)</span></div>
+<div class="tile"><b>214</b><span>틱톡 영상 한 개당 조회 중앙값</span></div>
+<div class="tile"><b>0회</b><span>아마존 일반 검색어 20개에서 스폰서 노출</span></div>
+<div class="tile"><b>37%</b><span>아마존 글 리뷰 중 무료 제공(Vine)</span></div>
+<div class="tile"><b>12/22</b><span>미국 메타 광고 6건 일괄 시작 (그전 판매는 메타 없이)</span></div>
+</div>
+
+<div class="card warn"><b>먼저 밝혀 둘 한계</b>
+<ul class="tight">
+<li><b>"월 3천 개"의 원 출처와 기간은 모른다.</b> 이 페이지의 숫자는 12/29 하루의 아마존 배지와 틱톡샵 누적 표시다.</li>
+<li>최근 30일에 블프 끝자락과 12/8~12/22 −15% 할인이 들어 있다. <b>할인 없는 달의 판매는 확인하지 못했다.</b></li>
+<li>틱톡 유료 광고비, 아마존 안 광고비, 메타에서 이미 끈 광고는 밖에서 볼 수 없다.</li>
+<li>틱톡 · 인스타 조회 중 미국 시청자 비중은 모른다.</li>
+</ul></div>
+
+<div class="card"><b>목차</b>
+<ol class="toc">
+<li><a href="#s1">한 장으로 보는 구조</a></li>
+<li><a href="#s2">월 3천 개가 맞나</a></li>
+<li><a href="#s3">아마존 검색에서는 안 보인다</a></li>
+<li><a href="#s4">싸게 정하고 거의 안 깎는다</a></li>
+<li><a href="#s5">상세페이지 15장이 말하는 순서</a></li>
+<li><a href="#s6">리뷰는 무료 제공으로 먼저 채웠다</a></li>
+<li><a href="#s7">틱톡: 터뜨린 게 아니라 깔았다</a></li>
+<li><a href="#s8">메타: 12/22에 막 시작한 아마존 직링크</a></li>
+<li><a href="#s9">회사: 인플루언서 플랫폼 주인의 브랜드</a></li>
+<li><a href="#s10">epii와 나란히 놓으면</a></li>
+<li><a href="#s11">레몬더마에 가져올 것 · 하지 말 것</a></li>
+<li><a href="#s12">반박해 본 것 · 모르는 것</a></li>
+</ol></div>
+
+<h2 id="s1">1. 한 장으로 보는 구조 <small>화살표는 실측된 경로만</small></h2>
+<svg viewBox="0 0 860 396" class="chart flow" role="img" aria-label="millimilli 수요 흐름도"><defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" class="fah"/></marker></defs><text x="10" y="18" class="fh">① 수요를 만든다</text><text x="305" y="18" class="fh">② 연결한다</text><text x="600" y="18" class="fh">③ 판다</text><rect x="10" y="30" width="250" height="94" rx="10" class="fb "/><text x="22" y="54" class="ft">자체 인플루언서 플랫폼 0.8L</text><text x="22" y="74" class="fs">대표가 운영사 대표를 겸한다</text><text x="22" y="91" class="fs">제휴 커미션 20~70% (자사 게시물)</text><text x="22" y="108" class="fs">영상 1개에 듀오 무상</text><rect x="10" y="152" width="250" height="112" rx="10" class="fb "/><text x="22" y="176" class="ft">틱톡 474명 · 인스타 141명</text><text x="22" y="196" class="fs">틱톡 조회 합 203만 · 영상당 중앙값 214</text><text x="22" y="213" class="fs">광고 표시 영상이 조회의 93%</text><text x="22" y="230" class="fs">같은 대본 묶음이 여러 계정에</text><text x="22" y="247" class="fs">2026년 6월부터 시작</text><rect x="10" y="292" width="250" height="94" rx="10" class="fb "/><text x="22" y="316" class="ft">메타 미국 7건</text><text x="22" y="336" class="fs">12/5 1건 · 12/22 6건</text><text x="22" y="353" class="fs">인스타그램 지면만</text><text x="22" y="370" class="fs">같은 영상에 제목 · 도착지만 교체</text><rect x="305" y="30" width="250" height="94" rx="10" class="fb "/><text x="317" y="54" class="ft">틱톡 장바구니 태그</text><text x="317" y="74" class="fs">외부 영상 149개 (26%)</text><text x="317" y="91" class="fs">음성 CTA &quot;yellow cart&quot;</text><rect x="305" y="152" width="250" height="112" rx="10" class="fb "/><text x="317" y="176" class="ft">브랜드 이름 검색</text><text x="317" y="196" class="fs">일반 검색어 20개: 스폰서 0회</text><text x="317" y="213" class="fs">&quot;millimilli&quot; 검색에서만 상단</text><text x="317" y="230" class="fs">자기 광고는 앰플 브랜드어에만</text><rect x="305" y="292" width="250" height="94" rx="10" class="fb "/><text x="317" y="316" class="ft">아마존 직링크 6 · 브릿지 1</text><text x="317" y="336" class="fs">광고마다 Attribution 태그</text><text x="317" y="353" class="fs">브릿지가 메타에 신호 7종 전송</text><rect x="600" y="30" width="250" height="94" rx="10" class="fb hot"/><text x="612" y="54" class="ft">미국 틱톡샵 누적 16,929</text><text x="612" y="74" class="fs">미스트 9,182개 · $14.99</text><text x="612" y="91" class="fs">평균 월 약 1,300개 (추정)</text><rect x="600" y="152" width="250" height="112" rx="10" class="fb hot"/><text x="612" y="176" class="ft">아마존 미국 월 2,200+</text><text x="612" y="196" class="fs">미스트 가족이 77%</text><text x="612" y="213" class="fs">리뷰의 37%가 Vine(무료 제공)</text><text x="612" y="230" class="fs">$14.99 고정 · 할인은 −15~20%</text><text x="612" y="247" class="fs">FBA · 미국 한 나라만</text><path d="M135,124 L135,150" class="fa " marker-end="url(#ah)"/><path d="M260,190 L303,92" class="fa " marker-end="url(#ah)"/><path d="M260,212 L303,208" class="fa " marker-end="url(#ah)"/><path d="M555,77 L598,77" class="fa " marker-end="url(#ah)"/><path d="M555,208 L598,208" class="fa " marker-end="url(#ah)"/><path d="M260,339 L303,339" class="fa " marker-end="url(#ah)"/><path d="M555,325 L612,268" class="fa " marker-end="url(#ah)"/></svg>
+<div class="card"><b>모든 접점에 같은 문장 한 묶음을 복사해 쓴다.</b>
+아마존 이미지 · 불릿, 메타 광고 본문, 영어 브릿지, 틱톡 대본에 같은 표기로 나온다:
+<span class="tag">500 Dalton</span> <span class="tag">팔자 −21.10% (4주)</span> <span class="tag">수분 +316.48%</span>
+<span class="tag">콜라겐수 43%</span> <span class="tag">#1 Olive Young</span> <span class="tag">10분에 1만 병</span> <span class="tag">Dr. Lee Joon</span>
+<p class="note" style="margin:8px 0 0">숫자의 실체: 임상은 22명 · 4주 · 대조군 없음, 수분 +316%는 팔 안쪽에 한 번 바른 직후 값이다. "#1"의 근거는 9장에 따로 적었다.</p></div>
+
+<h2 id="s2">2. 월 3천 개가 맞나 <small>아마존만으로도 범위 안, 틱톡샵을 더하면 넘는다</small></h2>
+<h3>아마존 미국 — 상품별 "지난달 구매" 배지 (하한값)</h3>
+<svg viewBox="0 0 860 214" class="chart" role="img"><text x="0" y="27" class="lb">미스트 라벤더 · $14.99</text><rect x="230" y="11" width="500" height="22" rx="4" class="bar"/><text x="736" y="27" class="val">1,000+</text><text x="0" y="67" class="lb">미스트 무향 · $14.99</text><rect x="230" y="51" width="250" height="22" rx="4" class="bar"/><text x="486" y="67" class="val">500+</text><text x="0" y="107" class="lb">앰플 · $15.99</text><rect x="230" y="91" width="250" height="22" rx="4" class="bar"/><text x="486" y="107" class="val">500+</text><text x="0" y="147" class="lb">미스트 2개 묶음 · $28.48</text><rect x="230" y="131" width="100" height="22" rx="4" class="bar"/><text x="336" y="147" class="val">200+</text><line x1="230" x2="840" y1="164" y2="164" class="grid"/><text x="0" y="187" class="lb us">레몬더마 US 전체 (11월 초 속도 🟡)</text><rect x="230" y="171" width="210" height="22" rx="4" class="bar us"/><text x="446" y="187" class="val">월 약 420</text></svg>
+<p class="note">🟢 12/29, 배송지 뉴욕 10001. 두 번의 독립 수집에서 같은 값. 배지는 "1K+ · 500+ · 200+"처럼 하한만 보여 준다. 하한 합 2,200, 구간 상한까지 더하면 약 3,500(🟡).
+듀오 · 메디 앰플은 배지가 없다(50 미만). 미스트 세 가지가 하한의 77%다. 판매자는 브랜드 직영 한 곳, 전부 아마존 창고 배송(FBA).</p>
+<h3>미국 틱톡샵 — 누적 판매 표시</h3>
+<svg viewBox="0 0 860 134" class="chart" role="img"><text x="0" y="27" class="lb">미스트 · $14.99</text><rect x="230" y="11" width="500" height="22" rx="4" class="bar"/><text x="736" y="27" class="val">9,182개</text><text x="0" y="67" class="lb">듀오(미스트+앰플) · $29.43</text><rect x="230" y="51" width="49" height="22" rx="4" class="bar"/><text x="285" y="67" class="val">903개</text><text x="0" y="107" class="lb">앰플 · $14.40</text><rect x="230" y="91" width="15" height="22" rx="4" class="bar"/><text x="251" y="107" class="val">283개</text></svg>
+<p class="note">🟢 상점 전체 누적 16,929개 · 리뷰 1,654건. 🟡 미스트는 첫 리뷰(6/1)부터 7개월이라 평균 월 약 1,300개. 다만 리뷰 표본을 월별로 세면 10~11월에 몰려 있어 달마다 고르지 않다.</p>
+<div class="card"><b>합치면</b> 미국에서 최근 한 달 <span class="num">3,500~5,000개</span> 범위로 본다(🟡 아마존 하한 2,200 + 틱톡샵 평균 1,300, 상단은 아마존 구간 상한). 병 수로는 2개 묶음 때문에 조금 더 많다.
+상세페이지의 "1,000,000+ Bottles sold"는 미국 숫자로는 설명되지 않는다 — 아마존 미국 누적은 평점 수로 거꾸로 세면 2.7만~5.4만 개 수준이다(🟡). 영국 · UAE 아마존에는 상품이 없고, 일본은 재고가 없다.</div>
+
+<h2 id="s3">3. 아마존 검색에서는 안 보인다 <small>브랜드 이름으로 찾아와야 나온다</small></h2>
+<div class="grid2">
+<div><table><tr><th>일반 검색어 (20개)</th><th>결과 수</th><th>스폰서</th><th>오가닉 위치</th></tr><tr><td>facial mist</td><td>60</td><td class="z">0</td><td class=z>없음</td></tr><tr><td>glow mist</td><td>60</td><td class="z">0</td><td class=z>없음</td></tr><tr><td>dewy mist</td><td>54</td><td class="z">0</td><td>미스트 라벤더 71번째(2쪽) · 듀오 87번째(2쪽)</td></tr><tr><td>collagen mist</td><td>60</td><td class="z">0</td><td>앰플 38번째(1쪽)</td></tr><tr><td>korean face mist</td><td>20</td><td class="z">0</td><td class=z>없음</td></tr><tr><td>hydrating face mist</td><td>56</td><td class="z">0</td><td class=z>없음</td></tr><tr><td>korean mist</td><td>34</td><td class="z">0</td><td class=z>없음</td></tr><tr><td>mist serum</td><td>34</td><td class="z">0</td><td class=z>없음</td></tr><tr><td>glass skin mist</td><td>24</td><td class="z">0</td><td class=z>없음</td></tr><tr><td>glass skin</td><td>60</td><td class="z">0</td><td class=z>없음</td></tr><tr><td>korean collagen serum</td><td>60</td><td class="z">0</td><td class=z>없음</td></tr><tr><td>setting mist</td><td>58</td><td class="z">0</td><td class=z>없음</td></tr><tr><td>collagen serum</td><td>60</td><td class="z">0</td><td class=z>없음</td></tr><tr><td>korean skincare</td><td>60</td><td class="z">0</td><td class=z>없음</td></tr><tr><td>collagen ampoule</td><td>60</td><td class="z">0</td><td class=z>없음</td></tr><tr><td>face mist</td><td>24</td><td class="z">0</td><td class=z>없음</td></tr><tr><td>korean glow serum</td><td>48</td><td class="z">0</td><td class=z>없음</td></tr><tr><td>korean ampoule</td><td>60</td><td class="z">0</td><td class=z>없음</td></tr><tr><td>olive young</td><td>59</td><td class="z">0</td><td class=z>없음</td></tr><tr><td>pore tightening serum</td><td>42</td><td class="z">0</td><td class=z>없음</td></tr></table></div>
+<div>
+<table><tr><th>브랜드 · 자기 용어 검색</th><th>결과</th></tr>
+<tr><td>millimilli mist</td><td class="ok">오가닉 2~4번째. 스폰서 칸은 향수 브랜드</td></tr>
+<tr><td>millimilli ampoule</td><td class="ok">듀오 스폰서 1번째 · 앰플 스폰서 2번째</td></tr>
+<tr><td>smile line mist</td><td class="z">상위 48개에 없음</td></tr>
+<tr><td>500 dalton protein mist</td><td class="z">상위 45개에 없음</td></tr>
+</table>
+<div class="card"><b>읽는 법</b>
+<ul class="tight">
+<li>검색 광고로 수요를 사지 않는다. 광고는 브랜드어 방어 수준이다.</li>
+<li>자기가 만든 말("smile line mist")로 검색해도 자기가 안 나온다. 상품 제목의 첫 단어들인데도 그렇다.</li>
+<li>그런데도 월 2,200개 이상이 팔린다 → 사람들이 <b>브랜드 이름을 알고 들어온다</b>는 뜻이다(🟡 다만 상품 페이지에 붙는 광고와 카테고리 순위에서 오는 유입은 이 조사로 볼 수 없다).</li>
+</ul></div>
+<p class="note">🟢 2026-12-29 04:35 UTC · 뉴욕 10001 · 검색어당 1~2쪽. 같은 판의 강자: medicube PDRN Glow Mist 4K+ · numbuzin 1K+ · fwee 1K+ · SUNGBOON EDITOR 800+ · d'alba 600+. 레몬더마도 이 20개에서 0회다.</p>
+</div></div>
+
+<h2 id="s4">4. 싸게 정하고 거의 안 깎는다 <small>미스트 가격 7개월</small></h2>
+<svg viewBox="0 0 860 250" class="chart" role="img"><line x1="56" x2="840" y1="154" y2="154" class="grid"/><text x="48" y="158" class="ax" text-anchor="end">$11.99</text><line x1="56" x2="840" y1="132" y2="132" class="grid"/><text x="48" y="136" class="ax" text-anchor="end">$12.74</text><line x1="56" x2="840" y1="69" y2="69" class="grid"/><text x="48" y="73" class="ax" text-anchor="end">$14.99</text><text x="152" y="228" class="ax" text-anchor="middle">6월</text><text x="247" y="228" class="ax" text-anchor="middle">7월</text><text x="343" y="228" class="ax" text-anchor="middle">8월</text><text x="438" y="228" class="ax" text-anchor="middle">9월</text><text x="534" y="228" class="ax" text-anchor="middle">10월</text><text x="630" y="228" class="ax" text-anchor="middle">11월</text><text x="725" y="228" class="ax" text-anchor="middle">12월</text><line x1="85" x2="85" y1="36" y2="210" class="ev"/><text x="89" y="18" class="evt">▲ 5월 하순 등록</text><line x1="273" x2="273" y1="36" y2="210" class="ev"/><text x="277" y="31" class="evt">▲ 7/25~8/2 −20%</text><line x1="642" x2="642" y1="36" y2="210" class="ev"/><text x="646" y="18" class="evt">▲ 11/20~12/1 −15%</text><line x1="699" x2="699" y1="36" y2="210" class="ev"/><text x="703" y="31" class="evt">▲ 12/8~12/22 −15%</text><polyline points="84.7,68.6 273.0,68.6 273.0,153.6 297.9,153.6 297.9,68.6 642.1,68.6 642.1,132.4 677.5,132.4 677.5,68.6 699.5,68.6 699.5,132.4 742.5,132.4 742.5,68.6 768.3,68.6" class="line"/></svg>
+<p class="note">🟡 Keepa 공개 그래프를 눈으로 읽은 값(오차 수 일). 7개월 동안 할인 창은 세 번, 깊이는 −15~20%, 끝나면 매번 $14.99로 돌아온다. 앰플($15.99)과 2개 묶음($28.48)도 같은 창에 같이 움직였다.
+지금은 쿠폰 · 딜 배지가 없고 정기배송(Subscribe &amp; Save $13.49)만 있다.</p>
+<table class="vs"><tr><th>어디서</th><th>미스트 값</th></tr>
+<tr><td>아마존 미국 · 틱톡샵 · YesStyle</td><td>$14.99 — 미국 안에서는 채널이 달라도 같은 값</td></tr>
+<tr><td>올리브영 글로벌</td><td>$22 (미국 배송 안 함)</td></tr>
+<tr><td>한국 자사몰</td><td>18,050원(1개) ~ 15,200원(5개 묶음의 개당)</td></tr>
+<tr><td>2027년 1~2월 예고 신제품</td><td>TXA 3% $29 · 레티날 0.1% $32 · NAD+ NMN 크림 $36 · 엑토인 선크림 $19 — 지금보다 두 배 높은 가격대로 올라간다(🔴 브랜드 자료)</td></tr>
+</table>
+
+<h2 id="s5">5. 상세페이지 15장이 말하는 순서 <small>숫자 → 증거 → 원리 → 기대치 → 사회적 증거</small></h2>
+<div class="strip"><figure><img loading="lazy" src="a/mist_lavender_1.jpg" alt=""><figcaption>1 병 + &quot;43% Collagen&quot;</figcaption></figure><figure><img loading="lazy" src="a/mist_lavender_2.jpg" alt=""><figcaption>2 팔자 −21.10% (4주)</figcaption></figure><figure><img loading="lazy" src="a/mist_lavender_3.jpg" alt=""><figcaption>3 3D 촬영 전후</figcaption></figure><figure><img loading="lazy" src="a/mist_lavender_4.jpg" alt=""><figcaption>4 &quot;500 Dalton Rule&quot;</figcaption></figure><figure><img loading="lazy" src="a/mist_lavender_5.jpg" alt=""><figcaption>5 &quot;Built for week 4 / Not day one&quot;</figcaption></figure><figure><img loading="lazy" src="a/mist_lavender_6.jpg" alt=""><figcaption>6 수분 +316.48%</figcaption></figure><figure><img loading="lazy" src="a/mist_lavender_7.jpg" alt=""><figcaption>7 눈가 −30.04%</figcaption></figure><figure><img loading="lazy" src="a/mist_lavender_8.jpg" alt=""><figcaption>8 &quot;1,000,000+ Bottles sold&quot;</figcaption></figure><figure><img loading="lazy" src="a/mist_lavender_9.jpg" alt=""><figcaption>9 성분 · 콜라겐수 43%</figcaption></figure><figure><img loading="lazy" src="a/mist_lavender_10.jpg" alt=""><figcaption>10 &quot;Viral on TikTok&quot; 8명</figcaption></figure><figure><img loading="lazy" src="a/mist_lavender_11.jpg" alt=""><figcaption>11 미스트+앰플 같이</figcaption></figure><figure><img loading="lazy" src="a/mist_lavender_12.jpg" alt=""><figcaption>12 사용법 4단계</figcaption></figure><figure><img loading="lazy" src="a/mist_lavender_13.jpg" alt=""><figcaption>13 용량 · 전성분</figcaption></figure><figure><img loading="lazy" src="a/mist_lavender_14.jpg" alt=""><figcaption>14 라벤더 vs 무향</figcaption></figure><figure><img loading="lazy" src="a/mist_lavender_15.jpg" alt=""><figcaption>15 (같은 장 반복)</figcaption></figure></div>
+<div class="steps"><div class="st"><b>숫자</b><span>−21.10% · 4주</span></div><span class="ar">→</span><div class="st"><b>증거 사진</b><span>3D 촬영 전후</span></div><span class="ar">→</span><div class="st"><b>원리</b><span>500 Dalton Rule</span></div><span class="ar">→</span><div class="st"><b>기대치 조정</b><span>week 4, not day one</span></div><span class="ar">→</span><div class="st"><b>숫자 둘 더</b><span>+316% · −30%</span></div><span class="ar">→</span><div class="st"><b>사회적 증거</b><span>100만 병 · 틱톡 8명</span></div><span class="ar">→</span><div class="st"><b>다음 제품</b><span>앰플과 같이</span></div><span class="ar">→</span><div class="st"><b>사용법</b><span>8인치 · 눌러 주기</span></div></div>
+<ul class="tight">
+<li><b>제목에 브랜드명이 없다.</b> "500 Dalton Protein Mist with 30 Collagen Peptides, Smile Line Face Mist…" — 숫자 + 형태 + 고민 부위 순서다.</li>
+<li><b>불릿 첫 줄이 임상이다.</b> "CLINICALLY TESTED ON SMILE LINES". 여섯 줄 중 두 줄에 smile lines가 들어간다.</li>
+<li><b>5번 장이 특이하다.</b> "4주 차를 보고 만든 제품, 첫날이 아니다"로 기대치를 미리 낮춘다. 그런데도 불만 1위는 "효과 없음 · 물 같음"이다(6장).</li>
+<li>🟡 표기가 서로 어긋난다: 브랜드는 500 Dalton인데 앰플 불릿은 200 Dalton, 43%를 "Protein Complex"와 "Collagen Water"로 섞어 쓰고, 의사의 직함이 장마다 다르다.</li>
+</ul>
+
+<h2 id="s6">6. 리뷰는 무료 제공으로 먼저 채웠다 <small>아마존 글 리뷰 339건 전수</small></h2>
+<div class="grid2">
+<div><h3>상품별 리뷰와 Vine(아마존 무료 제공 리뷰)</h3>
+<table><tr><th>상품</th><th>리뷰</th><th>Vine</th><th>비율</th><th>평균</th></tr><tr><td>미스트</td><td>145</td><td>15</td><td>10%</td><td>4.30</td></tr><tr><td>앰플</td><td>91</td><td>30</td><td>32%</td><td>4.65</td></tr><tr><td>메디 앰플</td><td>60</td><td>54</td><td>90%</td><td>4.32</td></tr><tr><td>마스크(판매 중지)</td><td>34</td><td>27</td><td>79%</td><td>4.09</td></tr><tr><td>듀오</td><td>9</td><td>0</td><td>0%</td><td>4.78</td></tr>
+<tr><td><b>합계</b></td><td><b>339</b></td><td><b>126</b></td><td><b>37%</b></td><td><b>4.38</b></td></tr></table>
+<p class="note">새 상품마다 첫 1~2달에 Vine을 몰아 받았다(마스크 2025-03, 메디 2025-09~11, 앰플 2026-06). 틱톡샵도 리뷰 첫 화면 5개 중 4개가 "Creator review of free product"다.</p></div>
+<div><h3>미스트 글 리뷰 월별 (아마존)</h3><svg viewBox="0 0 480 200" class="chart" role="img"><rect x="19.4" y="162.7" width="40.0" height="3.3" rx="3" class="bar"/><text x="39.4" y="156.7" class="val" text-anchor="middle">1</text><text x="39.4" y="184" class="ax" text-anchor="middle">5월</text><rect x="78.2" y="152.7" width="40.0" height="13.3" rx="3" class="bar"/><text x="98.1" y="146.7" class="val" text-anchor="middle">4</text><text x="98.1" y="184" class="ax" text-anchor="middle">6월</text><rect x="136.9" y="126.0" width="40.0" height="40.0" rx="3" class="bar"/><text x="156.9" y="120.0" class="val" text-anchor="middle">12</text><text x="156.9" y="184" class="ax" text-anchor="middle">7월</text><rect x="195.7" y="26.0" width="40.0" height="140.0" rx="3" class="bar hot"/><text x="215.6" y="20.0" class="val" text-anchor="middle">42</text><text x="215.6" y="184" class="ax" text-anchor="middle">8월</text><rect x="254.4" y="39.3" width="40.0" height="126.7" rx="3" class="bar hot"/><text x="274.4" y="33.3" class="val" text-anchor="middle">38</text><text x="274.4" y="184" class="ax" text-anchor="middle">9월</text><rect x="313.1" y="112.7" width="40.0" height="53.3" rx="3" class="bar"/><text x="333.1" y="106.7" class="val" text-anchor="middle">16</text><text x="333.1" y="184" class="ax" text-anchor="middle">10월</text><rect x="371.9" y="89.3" width="40.0" height="76.7" rx="3" class="bar"/><text x="391.9" y="83.3" class="val" text-anchor="middle">23</text><text x="391.9" y="184" class="ax" text-anchor="middle">11월</text><rect x="430.6" y="136.0" width="40.0" height="30.0" rx="3" class="bar us"/><text x="450.6" y="130.0" class="val" text-anchor="middle">9</text><text x="450.6" y="184" class="ax" text-anchor="middle">12월*</text></svg>
+<p class="note">8~9월이 정점이고 그 뒤로 줄었다. *12월은 24일까지.</p></div>
+</div>
+<div class="grid2">
+<div class="card do"><b>좋다고 한 말</b> (전체 339건 중 언급 수, 🟡 단어 매칭)<br>보습 164 · 광채 103 · 빨리 흡수 85 · 가성비 63 · 화장 위에 써도 됨 26 · 재구매 22</div>
+<div class="card dont"><b>불만</b> (1~3점 55건, 🟡 직접 읽고 분류)<br><b>효과 없음 · 물 같음 약 20</b> · 트러블 · 자극 약 12(라벤더 향 지목) · 끈적임 약 9 · 용량 작음 약 4</div>
+</div>
+<p><b>구매자는 어디서 왔다고 말하나:</b> TikTok 1건(부정), influencer · viral 2건, 광고 2건, Olive Young 0건. 상세페이지는 "Viral on TikTok"이라고 쓰지만 <b>구매자 글에는 그 흔적이 거의 없다</b>(🟢 339건 기준).</p>
+
+<h2 id="s7">7. 틱톡: 터뜨린 게 아니라 깔았다 <small>외부 영상 564개 · 크리에이터 474명</small></h2>
+<div class="grid2">
+<div><h3>월별 외부 영상 수</h3><svg viewBox="0 0 480 200" class="chart" role="img"><rect x="19.4" y="162.9" width="40.0" height="3.1" rx="3" class="bar"/><text x="39.4" y="156.9" class="val" text-anchor="middle">3</text><text x="39.4" y="184" class="ax" text-anchor="middle">5월</text><rect x="78.2" y="116.9" width="40.0" height="49.1" rx="3" class="bar"/><text x="98.1" y="110.9" class="val" text-anchor="middle">48</text><text x="98.1" y="184" class="ax" text-anchor="middle">6월</text><rect x="136.9" y="145.6" width="40.0" height="20.4" rx="3" class="bar"/><text x="156.9" y="139.6" class="val" text-anchor="middle">20</text><text x="156.9" y="184" class="ax" text-anchor="middle">7월</text><rect x="195.7" y="68.9" width="40.0" height="97.1" rx="3" class="bar"/><text x="215.6" y="62.9" class="val" text-anchor="middle">95</text><text x="215.6" y="184" class="ax" text-anchor="middle">8월</text><rect x="254.4" y="97.5" width="40.0" height="68.5" rx="3" class="bar"/><text x="274.4" y="91.5" class="val" text-anchor="middle">67</text><text x="274.4" y="184" class="ax" text-anchor="middle">9월</text><rect x="313.1" y="26.0" width="40.0" height="140.0" rx="3" class="bar hot"/><text x="333.1" y="20.0" class="val" text-anchor="middle">137</text><text x="333.1" y="184" class="ax" text-anchor="middle">10월</text><rect x="371.9" y="64.8" width="40.0" height="101.2" rx="3" class="bar"/><text x="391.9" y="58.8" class="val" text-anchor="middle">99</text><text x="391.9" y="184" class="ax" text-anchor="middle">11월</text><rect x="430.6" y="76.1" width="40.0" height="89.9" rx="3" class="bar us"/><text x="450.6" y="70.1" class="val" text-anchor="middle">88</text><text x="450.6" y="184" class="ax" text-anchor="middle">12월*</text></svg></div>
+<div><h3>월별 조회 수 (만 회)</h3><svg viewBox="0 0 480 200" class="chart" role="img"><rect x="19.4" y="165.7" width="40.0" height="1.0" rx="3" class="bar"/><text x="39.4" y="159.7" class="val" text-anchor="middle">0.2</text><text x="39.4" y="184" class="ax" text-anchor="middle">5월</text><rect x="78.2" y="126.9" width="40.0" height="39.1" rx="3" class="bar"/><text x="98.1" y="120.9" class="val" text-anchor="middle">24</text><text x="98.1" y="184" class="ax" text-anchor="middle">6월</text><rect x="136.9" y="26.0" width="40.0" height="140.0" rx="3" class="bar hot"/><text x="156.9" y="20.0" class="val" text-anchor="middle">86</text><text x="156.9" y="184" class="ax" text-anchor="middle">7월</text><rect x="195.7" y="144.8" width="40.0" height="21.2" rx="3" class="bar"/><text x="215.6" y="138.8" class="val" text-anchor="middle">13</text><text x="215.6" y="184" class="ax" text-anchor="middle">8월</text><rect x="254.4" y="74.8" width="40.0" height="91.2" rx="3" class="bar"/><text x="274.4" y="68.8" class="val" text-anchor="middle">56</text><text x="274.4" y="184" class="ax" text-anchor="middle">9월</text><rect x="313.1" y="144.8" width="40.0" height="21.2" rx="3" class="bar"/><text x="333.1" y="138.8" class="val" text-anchor="middle">13</text><text x="333.1" y="184" class="ax" text-anchor="middle">10월</text><rect x="371.9" y="153.0" width="40.0" height="13.0" rx="3" class="bar"/><text x="391.9" y="147.0" class="val" text-anchor="middle">8</text><text x="391.9" y="184" class="ax" text-anchor="middle">11월</text><rect x="430.6" y="162.7" width="40.0" height="3.3" rx="3" class="bar us"/><text x="450.6" y="156.7" class="val" text-anchor="middle">2</text><text x="450.6" y="184" class="ax" text-anchor="middle">12월*</text></svg></div>
+</div>
+<p class="note">🟢 2025-11~2026-05에는 영상이 9개뿐이다. 미국 틱톡은 2026년 6월에 시작했다 — 한국 인기가 넘어온 게 아니라 미국에서 새로 만든 것이다(🟡). 영상 수는 10월에 가장 많은데 조회는 7월 한 달(영상 한 개 71만)이 가장 크다. *12월은 22일까지.</p>
+<div class="grid2">
+<div><h3>누가 조회를 만들었나 (팔로워 구간별 조회 비중 %)</h3><svg viewBox="0 0 480 134" class="chart" role="img"><text x="0" y="27" class="lb">1만~10만 (131명)</text><rect x="150" y="11" width="270" height="22" rx="4" class="bar"/><text x="426" y="27" class="val">69%</text><text x="0" y="67" class="lb">10만 이상 (9명)</text><rect x="150" y="51" width="78" height="22" rx="4" class="bar"/><text x="234" y="67" class="val">20%</text><text x="0" y="107" class="lb">1만 미만 (334명)</text><rect x="150" y="91" width="39" height="22" rx="4" class="bar"/><text x="195" y="107" class="val">10%</text></svg>
+<p class="note">조회 합 203만. 상위 12개 영상이 70%를 차지하고, 영상당 중앙값은 214회다.</p></div>
+<div><h3>미국 틱톡샵 리뷰 표본 월별 (435건)</h3><svg viewBox="0 0 480 200" class="chart" role="img"><rect x="20.7" y="135.9" width="45.7" height="30.1" rx="3" class="bar"/><text x="43.6" y="129.9" class="val" text-anchor="middle">34</text><text x="43.6" y="184" class="ax" text-anchor="middle">6월</text><rect x="87.9" y="144.7" width="45.7" height="21.3" rx="3" class="bar"/><text x="110.7" y="138.7" class="val" text-anchor="middle">24</text><text x="110.7" y="184" class="ax" text-anchor="middle">7월</text><rect x="155.0" y="132.3" width="45.7" height="33.7" rx="3" class="bar"/><text x="177.9" y="126.3" class="val" text-anchor="middle">38</text><text x="177.9" y="184" class="ax" text-anchor="middle">8월</text><rect x="222.2" y="135.0" width="45.7" height="31.0" rx="3" class="bar"/><text x="245.0" y="129.0" class="val" text-anchor="middle">35</text><text x="245.0" y="184" class="ax" text-anchor="middle">9월</text><rect x="289.3" y="26.0" width="45.7" height="140.0" rx="3" class="bar hot"/><text x="312.1" y="20.0" class="val" text-anchor="middle">158</text><text x="312.1" y="184" class="ax" text-anchor="middle">10월</text><rect x="356.5" y="66.8" width="45.7" height="99.2" rx="3" class="bar hot"/><text x="379.3" y="60.8" class="val" text-anchor="middle">112</text><text x="379.3" y="184" class="ax" text-anchor="middle">11월</text><rect x="423.6" y="135.9" width="45.7" height="30.1" rx="3" class="bar us"/><text x="446.4" y="129.9" class="val" text-anchor="middle">34</text><text x="446.4" y="184" class="ax" text-anchor="middle">12월*</text></svg>
+<p class="note">틱톡샵 판매는 10~11월에 몰린 것으로 보인다(🟡 리뷰 날짜 기준).</p></div>
+</div>
+<ul class="tight">
+<li>🟢 <b>돈이 조회를 만든다.</b> 틱톡 광고 · 상업 표시가 붙은 영상이 369개(65%)인데 조회로는 93%다. 조회 1만 이상 35개 중 13개는 좋아요율이 1% 미만이다.</li>
+<li>🟢 <b>같은 대본이 여러 계정에서 돈다.</b> <code>#500DaltonChallenge</code>(6/5~8/14, 15명) → <code>#SkinFlooding #HydratedGlow #CollagenMist #KBeauty</code>(9/15~12/22, 59명 63개 · 조회의 32%). 아래 3번과 8번은 훅 문장이 글자까지 같다.</li>
+<li>🟢 <b>오래 가는 얼굴은 없다.</b> 3개 이상 올린 사람은 474명 중 18명이다. arriiray(팔로워 4만, 6개 · 74.8만 조회) 한 명이 전체 조회의 37%다.</li>
+<li>🔴 <b>제휴 조건(브랜드 계정 게시물):</b> 커미션 20~70% · 20건 팔면 $100 · 매출 $7,000이면 서울 여행 · "영상 1개에 듀오 무상"(7/2 "Smile Line Society").</li>
+</ul>
+<h3>조회 상위 12개의 첫 화면</h3>
+<div class="tt"><figure><img loading="lazy" src="a/01_arriiray.jpg" alt=""><figcaption>arriiray 71.4만 · &quot;GLOWY SKIN COCKTAIL&quot;</figcaption></figure><figure><img loading="lazy" src="a/02_dr.farzan.jpg" alt=""><figcaption>dr.farzan 12.8만 · 약사 &quot;your skin is dehydrated!&quot;</figcaption></figure><figure><img loading="lazy" src="a/03_emyybellydance.jpg" alt=""><figcaption>emyybellydance 9.4만 · &quot;fixing cakey, flaky makeup&quot;</figcaption></figure><figure><img loading="lazy" src="a/04_aisha.rz7.jpg" alt=""><figcaption>aisha.rz7 9.2만 · 얼굴에 선 긋기</figcaption></figure><figure><img loading="lazy" src="a/05_tara.elizabeth.official.jpg" alt=""><figcaption>tara.elizabeth 8.4만 · &quot;Sorry if you got it&quot;</figcaption></figure><figure><img loading="lazy" src="a/06_milkydew.jpg" alt=""><figcaption>milkydew 8.0만 · &quot;Kpop Idol secret… NOT botox&quot;</figcaption></figure><figure><img loading="lazy" src="a/07_kaymatchagirl.jpg" alt=""><figcaption>kaymatchagirl 7.5만 · &quot;what highlighter I&#x27;m wearing&quot;</figcaption></figure><figure><img loading="lazy" src="a/08_gcricbeauty.jpg" alt=""><figcaption>gcricbeauty 5.5만 · 3번과 같은 대본</figcaption></figure><figure><img loading="lazy" src="a/09_jacquelinefiguei56.jpg" alt=""><figcaption>jacquelinefiguei56 2.9만 · 병 들고 13초</figcaption></figure><figure><img loading="lazy" src="a/10_k_olah.jpg" alt=""><figcaption>k_olah 2.8만 · 화장 위 광</figcaption></figure><figure><img loading="lazy" src="a/11_czarinaxtecklah.jpg" alt=""><figcaption>czarinaxtecklah 2.7만 · &quot;never wearing makeup again&quot;</figcaption></figure><figure><img loading="lazy" src="a/12_jgerenaiavictoria.jpg" alt=""><figcaption>jgerenaiavictoria 2.6만 · Before / After</figcaption></figure></div>
+<div class="card"><b>히트 영상의 공통 공식</b> (🟡)
+<div class="steps"><div class="st"><b>첫 화면</b><span>병이 아니라 광 나는 얼굴 · 고민 부위에 동그라미</span></div><span class="ar">→</span><div class="st"><b>훅 두 갈래</b><span>&quot;뜨는 화장 해결&quot; / &quot;하이라이터 아닌데 광&quot;</span></div><span class="ar">→</span><div class="st"><b>사용법에 이름</b><span>skin flooding — 뿌리고 눌러 두 겹</span></div><span class="ar">→</span><div class="st"><b>근거 한 문장</b><span>500 Dalton · 단백질 30종</span></div><span class="ar">→</span><div class="st"><b>CTA</b><span>노란 장바구니 · 아래 링크</span></div></div>
+<p class="note" style="margin:0">12개 어디에도 가격 언급이 없다. 아마존은 Prime Day 같은 행사 때만 말한다.</p></div>
+<p class="note">인스타그램: 협업 · 태그 게시물 254개 · 141명, 파트너십 표기 166개. 미국용은 "4주 사용 일지(1주차 · 4주차)" 연속 게시가 많다. 비한국어 릴스 조회 324만 중 상위 10개가 94%이고, 상위 계정 다수가 조지아어권 이름이라 미국 시청자인지 알 수 없다(🟡).
+브랜드 계정 자체는 작다: 틱톡 @millimilli.us 3,975명 · 인스타 @millimilli.us 4,908명.</p>
+
+<h2 id="s8">8. 메타: 12/22에 막 시작한 아마존 직링크 <small>미국 7건 · 한국 9건, 한 페이지에서 집행</small></h2>
+<p>🟢 광고 라이브러리에 보이는 광고는 16건이고 전부 켜져 있다. 미국 7건은 인스타그램 지면에만 나가고, <b>6건이 아마존 상품 페이지로 바로 간다</b>(광고마다 아마존 어트리뷰션 태그). 1건만 영어 브릿지를 거친다.
+12/5에 1건, 12/22에 6건이 같은 날 시작했다 — 지금까지의 판매를 만든 것은 메타가 아니다. (🟡 이미 끈 광고는 라이브러리에 오래 남지 않아 12/5 이전 집행 여부는 알 수 없다.)</p>
+<div class="vids meta"><div><video controls preload="none" playsinline poster="a/m01_us_barista-highlighter.jpg" src="a/m01_us_barista-highlighter.mp4"></video><div class="cap"><b>12/5 · 17초</b><br><span class="note">&quot;the barista asked what highlighter I&#x27;m wearing&quot; → 끝 카드 Shop on Amazon</span></div></div><div><video controls preload="none" playsinline poster="a/m02_us_timessquare-smileline.jpg" src="a/m02_us_timessquare-smileline.mp4"></video><div class="cap"><b>12/22 · 13초</b><br><span class="note">&quot;The Smile Line Mist, a US best seller in 3 weeks.&quot; 팔자 확대 원</span></div></div><div><video controls preload="none" playsinline poster="a/m03_us_kitchen-holygrail.jpg" src="a/m03_us_kitchen-holygrail.mp4"></video><div class="cap"><b>12/22 · 17초</b><br><span class="note">&quot;Three holy grails I waited a literal month for.&quot; → 품절 압박</span></div></div><div><video controls preload="none" playsinline poster="a/m04_us_robe-smilelines-500da.jpg" src="a/m04_us_robe-smilelines-500da.mp4"></video><div class="cap"><b>12/22 · 26초</b><br><span class="note">&quot;She said Her Smile Lines Look softer&quot; · 500 Dalton Rule · 40 plus</span></div></div><div><video controls preload="none" playsinline poster="a/m05_us_over40-spray-watch.jpg" src="a/m05_us_over40-spray-watch.mp4"></video><div class="cap"><b>12/22 · 42초</b><br><span class="note">초록 띠 &quot;Over 40? Just spray &amp; watch&quot; · 뿌리고 지켜보기</span></div></div></div>
+<div class="grid2">
+<div><h3>미국 7건 본문에 반복되는 것</h3><svg viewBox="0 0 480 334" class="chart" role="img"><text x="0" y="27" class="lb">500 Dalton</text><rect x="190" y="11" width="240" height="22" rx="4" class="bar"/><text x="436" y="27" class="val">7건</text><text x="0" y="67" class="lb">&quot;Results may vary.&quot;</text><rect x="190" y="51" width="240" height="22" rx="4" class="bar"/><text x="436" y="67" class="val">7건</text><text x="0" y="107" class="lb">팔자주름 (smile lines)</text><rect x="190" y="91" width="171" height="22" rx="4" class="bar"/><text x="367" y="107" class="val">5건</text><text x="0" y="147" class="lb">#1 Olive Young · Korea&#x27;s #1</text><rect x="190" y="131" width="137" height="22" rx="4" class="bar"/><text x="333" y="147" class="val">4건</text><text x="0" y="187" class="lb">2개 묶음</text><rect x="190" y="171" width="137" height="22" rx="4" class="bar"/><text x="333" y="187" class="val">4건</text><text x="0" y="227" class="lb">+316.48% 보습</text><rect x="190" y="211" width="103" height="22" rx="4" class="bar"/><text x="299" y="227" class="val">3건</text><text x="0" y="267" class="lb">10분에 1만 개</text><rect x="190" y="251" width="103" height="22" rx="4" class="bar"/><text x="299" y="267" class="val">3건</text><text x="0" y="307" class="lb">가격 표기</text><rect x="190" y="291" width="34" height="22" rx="4" class="bar"/><text x="230" y="307" class="val">1건</text></svg>
+<p class="note">제목 7개는 전부 다르다. 같은 영상 파일에 제목 · 본문 · 도착 상품만 바꾼 광고도 있다. 12/22 6건은 한 번에 던진 시험 묶음으로 보이며 아직 승자를 말할 수 없다.</p></div>
+<div><h3>브릿지 한 장이 메타에 보내는 신호</h3>
+<div class="steps"><div class="st"><b>광고 클릭</b><span>캠페인 ID를 주소에 실음</span></div><span class="ar">→</span><div class="st"><b>브릿지 도착</b><span>PageView · ViewContent</span></div><span class="ar">→</span><div class="st"><b>영상 재생</b><span>CreatorVideo</span></div><span class="ar">→</span><div class="st"><b>구매 버튼</b><span>AmazonClick · InitiateCheckout · HighIntent</span></div><span class="ar">→</span><div class="st"><b>아마존 앱 열기</b><span>AmazonOpen</span></div><span class="ar">→</span><div class="st"><b>아마존</b><span>태그에 캠페인 ID 전달</span></div></div>
+<p class="note">🟢 페이지 HTML을 직접 확인(12/29). 브릿지는 결제 없이 아마존으로만 보낸다. 홀리데이 가격($24.78)은 12/7~12/21에만 뜨게 걸려 있다.
+반면 영어 홈에는 메타 픽셀도 어트리뷰션 태그도 없고, 코드 주석에 "나중에 Attribution 링크로 바꿀 것"이라고 적혀 있다 — 막 만들고 있는 중이다.</p></div>
+</div>
+<div class="sheet"><img loading="lazy" src="a/m02_us_timessquare-smileline_sheet.jpg" alt="">
+<p class="note">12/22 영상(13초) 프레임. "US best seller in 3 weeks" · "1 month waitlist in Korea" · "Dr. Jun LEE (Exosome Developer)" 자막이 순서대로 나온다. 배경의 대형 병 조형물은 합성으로 보인다(🟡). 인물은 실촬영으로 보이고, 협찬 표시는 프레임에서 안 보인다(🟡).</p></div>
+<h3>같은 페이지에서 한국 광고도 돈다</h3>
+<div class="strip"><figure><img loading="lazy" src="a/m06_kr_holiday-static.jpg" alt=""><figcaption>한국 정지 이미지 — &quot;21.10% 4주 팔자주름 개선 · 올리브영 1위&quot;</figcaption></figure><figure><img loading="lazy" src="a/m07_kr_myunacherry-1month.jpg" alt=""><figcaption>한국 파트너십 — &quot;첫개봉 한달 후?&quot;</figcaption></figure><figure><img loading="lazy" src="a/m08_kr_bina-before-after.jpg" alt=""><figcaption>한국 파트너십 — 전 · 후</figcaption></figure><figure><img loading="lazy" src="a/m10_kr_milly-5weeks.jpg" alt=""><figcaption>한국 파트너십 — &quot;팔자주름 탈출 5주&quot;</figcaption></figure></div>
+<p class="note">한국 9건은 파트너십 8 + 정지 이미지 1. 메시지는 "팔자주름 + 기간 기록(2주 · 1개월 · 5주 · 3개월)"으로 미국과 같은 축이다. 정지 이미지는 병 4개의 작은 라벨 글자가 서로 다르게 뭉개져 있어 AI 합성 또는 보정으로 추정한다(🟡).</p>
+
+<h2 id="s9">9. 회사: 인플루언서 플랫폼 주인의 브랜드 <small>직원 6명 안팎 · 투자 유치 기록 없음</small></h2>
+<table class="sum">
+<tr><td>법인</td><td>(주)밀리어스 · 서울 강남 · 2020-03 설립. millimilli와 milli²는 같은 브랜드다(🟢 상표 · 자사몰 하단)</td></tr>
+<tr><td>대표</td><td>유민혜. 같은 사람이 <b>인플루언서 체험단 플랫폼 0.8L(공팔리터) 운영사 (주)공팔리터글로벌의 대표</b>다(🟢 두 회사 사이트 하단에서 직접 확인). 미국 틱톡샵 판매자도 이 법인이다</td></tr>
+<tr><td>규모</td><td>직원 6명 안팎(국민연금) · 매출 79.9억 원(연도 미표기 🟢) · 브랜드 자료는 2023년 30억 → 2025년 80억이라고 말한다(🔴)</td></tr>
+<tr><td>미국 조직</td><td>확인 범위에서 미국 법인 없음. 한국에서 운영한다</td></tr>
+<tr><td>전문가</td><td>Dr. Lee Joon — 실존 피부과 전문의, 전 엑소코바이오 최고의학책임자(🟢). "공동 개발"의 계약 형태는 미확인. 미스트 전성분에 엑소좀은 없다</td></tr>
+</table>
+<div class="steps"><div class="st"><b>2025-03</b><span>아마존 미국 첫 상품(마스크)</span></div><span class="ar">→</span><div class="st"><b>2025-11-18</b><span>미스트 한국 출시</span></div><span class="ar">→</span><div class="st"><b>2026-05 하순</b><span>아마존 미국에 미스트 · 앰플</span></div><span class="ar">→</span><div class="st"><b>2026-06</b><span>틱톡 외부 영상 시작 · Prime Day</span></div><span class="ar">→</span><div class="st"><b>8~9월</b><span>아마존 리뷰 정점</span></div><span class="ar">→</span><div class="st"><b>10~11월</b><span>틱톡 영상 · 틱톡샵 정점</span></div><span class="ar">→</span><div class="st"><b>12/22</b><span>메타 6건 시작</span></div></div>
+<div class="card warn"><b>"올리브영 1위"는 어디까지 사실인가</b>
+<ul class="tight">
+<li>🟢 제3자 주간 랭킹(한 곳)으로는 미스트/오일 부문 1위가 <b>2026-05-25~31 한 주</b>다. 리뉴얼한 새 상품으로 올랐고, 그 외 주는 9~93위다.</li>
+<li>🔴 "전체 1위 3회"는 브랜드 자료에만 있다. 각주는 특가 · 세일 날 하루치 실시간 순위다.</li>
+<li>🟢 각주 날짜가 자료마다 다르다(한국 광고 이미지 11/20 · 영어 브릿지 12/2). 미스트 각주 "Mar 17, 2025"는 미스트 출시(2025-11-18)보다 앞이라 오기로 보인다.</li>
+<li>🔴 "10분에 1만 병" · "100만 병" · "재구매 40%"는 보도자료 반복이고 독립 확인이 없다. 7/7 "Prime Day Top 50" 기사는 유료 배포형이다.</li>
+</ul></div>
+<p class="note">커뮤니티 · 검색: 레딧에서 브랜드가 실제로 나온 글은 2개뿐이고 주요 뷰티 게시판에는 0건이다. 구글 트렌드 "millimilli"는 미국에서 한 주(12/20 주)만 0이 아니다. Allure 같은 매체 기사는 찾지 못했다.</p>
+
+<h2 id="s10">10. epii와 나란히 놓으면 <small>같은 길, 다른 연료</small></h2>
+<table class="vs"><tr><th></th><th>epii (11/25 조사)</th><th>millimilli (12/29 조사)</th></tr>
+<tr><td>아마존 미국 진입</td><td>2025-12</td><td>2026-05 하순</td></tr>
+<tr><td>히어로 가격</td><td>$24.99</td><td>$14.99</td></tr>
+<tr><td>아마존 배지 하한 합</td><td>7,100+ (블프 딥딜 중)</td><td>2,200+ (−15% 창 포함)</td></tr>
+<tr><td>일반 검색어 노출</td><td>18개 중 0</td><td>20개 중 스폰서 0 · 오가닉 2건(2쪽 뒤)</td></tr>
+<tr><td>틱톡 외부 크리에이터</td><td>429명 · 수집 조회 약 8,500만</td><td>474명 · 203만</td></tr>
+<tr><td>미국 틱톡샵 누적</td><td>11,457개</td><td>16,929개</td></tr>
+<tr><td>메타 광고</td><td>541건 · 자사몰 중심</td><td>16건(미국 7) · 12/22 시작 · 아마존 직링크</td></tr>
+<tr><td>할인</td><td>블프 −50~60%</td><td>−15~20% 세 번</td></tr>
+<tr><td>리뷰 초기 채움</td><td>출시 직후 비인증 장문 리뷰</td><td>Vine 37%</td></tr>
+<tr><td>신제품 주기</td><td>6~8주마다 히어로</td><td>미스트 한 개 + 앰플</td></tr>
+<tr><td>회사</td><td>12명 · 시드 170억(🔴 단일 출처)</td><td>6명 · 투자 없음 · 자체 인플루언서 플랫폼</td></tr>
+<tr><td>중동</td><td>UAE 강함</td><td>없음</td></tr>
+</table>
+<div class="grid2">
+<div class="card"><b>같은 점</b><br>아마존 검색 광고로 수요를 사지 않는다. 아마존 밖 크리에이터 물량으로 브랜드 이름 검색을 만들고, 틱톡샵과 아마존이 같은 수요를 나눠 받는다.</div>
+<div class="card"><b>다른 점</b><br>epii는 <b>조회</b>를 샀고(약 8,500만), millimilli는 <b>사람 수</b>를 깔았다(조회는 epii의 2%). epii는 깊은 할인과 신제품 연타, millimilli는 싼 정가와 제품 한 개다. 사람 수는 비슷한데 아마존 배지 합은 epii가 세 배다(epii 값은 블프 딥딜 중) — 조회 규모가 판매 규모를 가른 것으로 보인다(🟡).</div>
+</div>
+
+<h2 id="s11">11. 레몬더마에 가져올 것 · 하지 말 것 <small>전부 가설 — 채택은 따로 판단</small></h2>
+<p class="note">채점(클론 가치): 직관성 5 · 자극성 4 · AI로 재현 3 · 우리와 맞는 정도 3 = <b>15/20</b></p>
+<div class="card do"><b>소재 · 상세페이지에서 가져올 것</b>
+<table><tr><th>그들이 한 것</th><th>우리 변형 아이디어</th></tr>
+<tr><td><b>제품 별칭 = 고민 부위</b> ("Smile Line Mist")</td><td>세럼 · 크림에 부위 별칭 한 개씩을 정해 제목 · 첫 불릿 · 이미지 2장 · 광고 제목에 똑같이 쓴다. 어느 부위가 이기는지는 소재 장부의 부위 태그로 먼저 본다</td></tr>
+<tr><td><b>기대치 카드</b> "Built for week 4 / Not day one"</td><td>상세페이지 5번째 장에 전 · 2주 · 4주 얼굴 한 줄. "효과 없음" 불만을 미리 막는 장</td></tr>
+<tr><td><b>숫자 한 묶음을 전 채널 복사</b></td><td>우리 임상 · 성분 숫자 3~4개를 한 묶음으로 고정하고 상세페이지 · 메타 본문 · 브릿지에 같은 표기로</td></tr>
+<tr><td>훅 <b>"People keep asking what highlighter I'm wearing… I'm literally not wearing any."</b></td><td>광 · 톤 훅의 세럼판. 첫 화면은 병이 아니라 맨얼굴</td></tr>
+<tr><td>훅 <b>"POV: You finally found the secret to fixing cakey, flaky makeup."</b></td><td>고민 부위에 동그라미를 그리고 시작</td></tr>
+<tr><td><b>"Over 40? Just spray &amp; watch"</b> 초록 띠 + 무편집 42초</td><td>연령 호명 + 바르고 지켜보기. 나이 반전 얼굴 계열과 맞는다</td></tr>
+<tr><td><b>같은 영상에 제목 · 본문 · 도착 상품만 바꿔 2개</b></td><td>히어로 영상 1편 × 도착지(세럼 / 크림 / 세트)</td></tr>
+<tr><td><b>사용법에 이름</b> ("skin flooding")</td><td>우리 2단계 루틴에 이름 하나</td></tr>
+</table></div>
+<div class="card do"><b>운영에서 가져올 것</b>
+<ul class="tight">
+<li><b>한 부모 아래 변형 3개(향 · 무향 · 2개 묶음) + 듀오.</b> 배지가 변형마다 붙고 2개 묶음이 객단가를 올린다.</li>
+<li><b>싼 정가, 얕은 할인, 같은 값 복귀.</b> 7개월에 세 번뿐이다.</li>
+<li><b>신상품 첫 1~2달에 Vine을 몰아 쓴다.</b></li>
+<li><b>제휴 모집 영상 자체가 콘텐츠다.</b> "Free skincare. One video. That's it."</li>
+<li><b>브릿지 신호 7종</b> — 특히 "아마존 앱으로 열기"와 "영상 재생"을 따로 보낸다. 우리 브릿지 신호와 한 줄씩 대조해 볼 만하다.</li>
+</ul></div>
+<div class="card dont"><b>하지 말 것</b>
+<ul class="tight">
+<li>근거가 약한 순위 · 누적 주장("#1", "100만 병", "3주 만에 미국 베스트셀러"). 각주 날짜가 자료마다 다른 상태로 광고에 쓰고 있다.</li>
+<li>"진피까지" 같은 침투 단정, 시술 비유("hydrafacial in a bottle").</li>
+<li><b>무향 · 나이아신아마이드 2% · 아데노신을 효능 소구로 쓰는 것</b> — 우리 금지 문구와 충돌한다.</li>
+<li>협찬 표시 없는 후기형 광고.</li>
+</ul></div>
+<div class="card"><b>이들의 빈 곳</b>
+<ul class="tight">
+<li>불만 1위가 "물 같다 · 효과 없다"다. 미스트 형태의 한계이고, 바르는 제형의 "남는 느낌"은 반대편 장점이다.</li>
+<li>라벤더 향 자극 지목(약 12건).</li>
+<li>리뷰의 37%가 무료 제공분이다.</li>
+<li>자기 말("smile line mist")로 검색해도 자기가 안 나온다. 부위 검색어는 아직 비어 있다.</li>
+</ul></div>
+
+<h2 id="s12">12. 반박해 본 것 · 모르는 것</h2>
+<table class="vs"><tr><th>주장</th><th>판정</th><th>반박해 본 내용</th></tr>
+<tr><td>월 3천 개</td><td><span class="tag g">범위로 통과</span></td><td>아마존 하한 2,200 · 상한 약 3,500. 배지는 하한이고 최근 30일에 할인 창이 들어 있다. 평상 달 값과 "3천"의 원 출처는 모른다</td></tr>
+<tr><td>"월 3천은 아마존 숫자가 아니다"</td><td><span class="tag r">정정</span></td><td>조사 중 처음 만든 검색 지도는 제목에 브랜드명이 있는 상품만 세어 미스트를 놓쳤다. 상품 번호(ASIN)로 다시 세어 배지를 확인했다</td></tr>
+<tr><td>수요는 아마존 밖에서 온다</td><td><span class="tag">부분 통과</span></td><td>일반 검색어 스폰서 0은 실측. 다만 카테고리 순위 유입과 상품 페이지 광고는 못 본다. 구매자 글에 틱톡 언급이 1건뿐이라는 반대 신호도 있다</td></tr>
+<tr><td>틱톡에서 바이럴</td><td><span class="tag r">강등</span></td><td>조회 합 203만 · 중앙값 214. 바이럴이 아니라 다수 제휴 게시다. 해시태그 없는 유료 광고는 수집에 안 잡혀 실제 노출은 더 클 수 있다</td></tr>
+<tr><td>메타 광고가 성장을 만들었다</td><td><span class="tag r">기각(현시점)</span></td><td>미국 광고 시작이 12/5 · 12/22다. 끈 광고는 안 보인다는 단서가 붙는다</td></tr>
+<tr><td>올리브영 1위</td><td><span class="tag">부분 통과</span></td><td>제3자 주간 1위 1회(한 곳 출처). 나머지는 브랜드 자료</td></tr>
+<tr><td>10분 1만 병 · 100만 병</td><td><span class="tag r">미확인</span></td><td>브랜드 주장. 독립 확인 없음</td></tr>
+<tr><td>대표 = 인플루언서 플랫폼 대표</td><td><span class="tag g">통과</span></td><td>두 회사 사이트 하단에서 대표 이름 · 사업자번호 직접 확인</td></tr>
+</table>
+<div class="card warn"><b>모르는 채로 남긴 것</b>
+<ul class="tight">
+<li>"월 3천 개"의 원 출처, 할인 없는 달의 아마존 배지</li>
+<li>틱톡샵 월별 실제 판매, 지금의 커미션율, 틱톡 유료 광고비</li>
+<li>틱톡 · 인스타 조회 중 미국 시청자 비중, 틱톡 조회가 아마존 구매로 넘어간 양</li>
+<li>아마존 안 광고비와 상품 페이지 광고</li>
+<li>메타에서 이미 끈 광고, 지출 · 성과, 12/22 묶음 중 승자</li>
+<li>미스트 실제 제조사, 매출 79.9억의 귀속 연도, 의사와의 계약 형태</li>
+</ul>
+<p class="note" style="margin:6px 0 0">다시 볼 때: 4주 뒤(2027-01 말) 아마존 배지 · 메타에 남은 광고 · 틱톡샵 누적. 재조회 키는 저장소 정본 <code>millimilli-teardown.md</code> 머리말에 있다.</p></div>
+
+<p class="note" style="margin-top:40px">배지: 🟢 직접 수집한 값 · 🟡 추정 · 🔴 브랜드 자기주장 또는 가설. 수집 2026-12-29 (아마존 검색 · 상세 · 리뷰 339건 · Keepa 그래프 · 메타 광고 라이브러리 16건 · 틱톡 영상 720개 · 인스타 254개 · 틱톡샵 · 자사몰 · 기업 정보). 정본은 저장소 <code>30_growth/marketing/us/market-research/millimilli-teardown.md</code>.</p>
+</div></body></html>
